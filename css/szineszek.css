@@ -1,0 +1,116 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#menu{
+    width: 100%;
+    margin: 0;
+    height: 60px;
+    background-color: rgb(255, 217, 0);
+    display: flex;
+    align-items: center;
+}
+#menu a{
+    color: black;
+    font-size: 22px;
+    font-weight: bold;
+    height: 100%;
+    width: 300px;
+    text-align: center;
+    align-content: center;
+    border: 3px solid rgb(39, 39, 39);
+    box-sizing: border-box;
+    text-decoration: none;
+}
+#menu a:hover{
+    text-decoration: underline;
+    border-color: rgb(205, 153, 50);
+}
+main{
+    width: 70%;
+    margin: auto;
+    margin-top: 30px;
+    text-align: center;
+}
+#ujszinesz{
+    width: 70%;
+    margin: auto;
+    border-radius: 30px;
+    border: 2px solid rgb(181, 181, 181);
+}
+form{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+input{
+    width: 250px;
+    height: 25px;
+    border-radius: 10px;
+    border: 2px solid rgb(255, 217, 0);
+}
+button{
+    grid-column: span 2;
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    color: black;
+    border-radius: 10px;
+    background-color: rgb(255, 217, 0);
+    border: 2px solid rgb(255, 217, 0);
+}
+button:hover{
+    background-color: rgb(255, 232, 99);
+}
+.szinesz{
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: rgb(39, 39, 39);
+    color: white;
+    -webkit-box-shadow: 7px 7px 10px 0px rgba(77,76,77,1);
+    -moz-box-shadow: 7px 7px 10px 0px rgba(77,76,77,1);
+    box-shadow: 7px 7px 10px 0px rgba(77,76,77,1);
+}
+.kep{
+    width: 20%;
+    align-content: center;
+}
+.adatok{
+    width: 60%;
+    text-align: left;
+    font-size: 22px;
+}
+
+.szinesz img{
+    width: 150px;
+    height: 150px;
+    object-fit: fill;
+    border-radius: 80px;
+}
+.szinesz h3{
+    margin-left: 60px;
+}
+.szinesz ol{
+    text-align: left;
+    margin-left: 60px;
+
+}
+ol li{
+    padding: 5px;
+}
